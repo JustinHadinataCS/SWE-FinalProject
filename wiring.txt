@@ -1,0 +1,22 @@
+Arduino (Left Side):
+Arduino GND → DHT 22 (-)
+Arduino  GND → Breadboard (-)
+Arduino 5V → DHT 22 (+)
+
+Arduino (Right Side):
+Digital PWM 2 → DHT  22 (Out)
+Digital PWM 9 → Mosfet SIG (Left side)
+
+Mostfet Right side:
+V -→ Fan black wire
+
+Mostfet Left side:
+Mosfet VCC → Arduino 5v
+Mosfet GND → Arduino GND
+
+Fan:
+Red wire to + breadboard.
+
+12 V Adapter:
+( - ) Adapter goes to the end side of the - Bread board
+( + ) Adapter goes to the end side of the + Bread board
